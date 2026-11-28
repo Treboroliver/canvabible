@@ -1,0 +1,14 @@
+# Ambientes e cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Configurações de IDE / ferramentas locais
+.vscode/
+.aicb/
+.idea/
+.DS_Store
+Thumbs.db
