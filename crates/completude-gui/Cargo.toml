@@ -1,0 +1,13 @@
+[package]
+name = "completude-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "completude"
+path = "src/main.rs"
+
+[dependencies]
+completude-core = { path = "../completude-core" }
+iced.workspace = true

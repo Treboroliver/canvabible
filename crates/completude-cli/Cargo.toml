@@ -1,0 +1,15 @@
+[package]
+name = "completude-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "completude-cli"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+completude-core = { path = "../completude-core" }
+serde_json.workspace = true
